@@ -37,6 +37,13 @@ Imagenes*Power*BI/
 *logo*.jpg
 *logo*.png
 
+# Capturas FUENTE sin sanear: NO subir los originales (.jpg/.pdf) de img/
+img/*.jpg
+img/*.jpeg
+img/*.pdf
+# Sí subir solo las versiones saneadas (PNG) del repo
+!img/*.png
+
 # Sistema
 Thumbs.db
 desktop.ini
