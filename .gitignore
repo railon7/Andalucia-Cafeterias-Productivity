@@ -1,0 +1,43 @@
+# --- Archivos reales de Power BI (NUNCA subir el .pbix con datos) ---
+*.pbix
+*.pbit
+*.pbids
+
+# Datos y registros reales
+*.log
+logs/
+Trabajados/
+*_real.*
+datos/
+*.xlsx
+*.xlsm
+*.xls
+*.mdb
+*.accdb
+*.csv
+# Excepción: sí publicamos los ejemplos ficticios
+!ejemplos/*.example.csv
+
+# Listas/config con rutas privadas (publicar solo *.example.*)
+config.txt
+proyectos.txt
+Connections
+Settings
+Metadata
+
+# Secretos
+.env
+*.key
+*secret*
+*token*
+
+# Imágenes/recursos internos (logos, capturas con datos)
+Imagenes/
+Imagenes*Power*BI/
+*logo*.jpg
+*logo*.png
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

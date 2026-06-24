@@ -1,0 +1,4 @@
+Terminal,Centro,Segmento,Grupo Reunido,Tipo,Apertura,Cierre,HorasApertura,NombreAnalitica
+T001,Cafetería Centro A,Corporativo,Grupo 1,Cafetería,08:00,20:00,12,AN-01
+T002,Cafetería Centro B,Hospital,Grupo 1,Cafetería,08:00,20:00,12,AN-02
+T003,Cafetería Centro C,Centro comercial,Grupo 1,Cafetería,08:00,20:00,12,AN-03

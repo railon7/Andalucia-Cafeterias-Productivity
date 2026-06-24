@@ -1,0 +1,13 @@
+Tipo,Año,Mes,Terminal,centro,Concepto,id_concepto,Importe,Facturación,Fecha
+Real,2024,1,T001,Centro X,Coste de personal,1,4064.03,22619.49,2024-01-31
+Real,2024,1,T001,Centro X,Materia prima,2,7004.25,20989.7,2024-01-31
+Real,2024,1,T001,Centro X,Alquiler,3,3716.23,26761.15,2024-01-31
+Real,2024,1,T001,Centro X,Suministros,4,11410.48,30556.35,2024-01-31
+Real,2024,1,T002,Centro X,Coste de personal,1,7187.57,40474.47,2024-01-31
+Real,2024,1,T002,Centro X,Materia prima,2,8918.16,23734.2,2024-01-31
+Real,2024,1,T002,Centro X,Alquiler,3,10626.4,34264.87,2024-01-31
+Real,2024,1,T002,Centro X,Suministros,4,2607.41,22236.56,2024-01-31
+Real,2024,1,T003,Centro X,Coste de personal,1,8467.71,37205.14,2024-01-31
+Real,2024,1,T003,Centro X,Materia prima,2,8320.76,21810.35,2024-01-31
+Real,2024,1,T003,Centro X,Alquiler,3,12210.26,35860.99,2024-01-31
+Real,2024,1,T003,Centro X,Suministros,4,7884.5,22093.56,2024-01-31
