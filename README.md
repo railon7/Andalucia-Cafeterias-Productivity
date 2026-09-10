@@ -1,6 +1,11 @@
+[![Español](https://img.shields.io/badge/Idioma-Español-blue)](#es) [![English](https://img.shields.io/badge/Language-English-green)](#en)
+
+<a id="es"></a>
 # Andalucia-Cafeterias-Productivity
 
 Dashboard de **Power BI** para el control de productividad de una cadena de cafeterías multicentro: ventas, horas trabajadas, tickets, ticket medio, productividad por hora, analítica de resultados frente a presupuesto y comparativas interanuales.
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?logoColor=black) ![Power Query M](https://img.shields.io/badge/Power%20Query-M-217346?logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white) ![Access](https://img.shields.io/badge/Access-A4373A?logo=microsoftaccess&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 > Versión **genérica y sin datos sensibles** de un proyecto real. Se han sustituido nombres de empresa, usuarios, rutas, URLs y sistemas internos por marcadores (`Cliente A`, `tu_usuario`, `<RUTA_FUENTE>`, `TPV_A`/`TPV_B`). El `.pbix` original con datos reales **no** forma parte del repositorio.
 
@@ -86,9 +91,12 @@ MIT — ver [`LICENSE`](LICENSE).
 
 ---
 
+<a id="en"></a>
 # Andalucia-Cafeterias-Productivity
 
 **Power BI** dashboard for productivity monitoring of a multi-location coffee shop chain: sales, hours worked, tickets, average ticket value, productivity per hour, results analytics vs. budget, and year-over-year comparisons.
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?logoColor=black) ![Power Query M](https://img.shields.io/badge/Power%20Query-M-217346?logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white) ![Access](https://img.shields.io/badge/Access-A4373A?logo=microsoftaccess&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 > **Generic and anonymized version** of a real project. Company names, users, paths, URLs, and internal systems have been replaced with placeholders (`Client A`, `your_user`, `<SOURCE_PATH>`, `POS_A`/`POS_B`). The original `.pbix` file with real data is **not** included in the repository.
 
